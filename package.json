@@ -1,0 +1,28 @@
+{
+  "name": "jarvis",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js",
+    "test": "node --test tests/"
+  },
+  "keywords": [
+    "assistant",
+    "jarvis",
+    "todoist",
+    "telegram",
+    "automation"
+  ],
+  "author": "Karen GHARA",
+  "license": "MIT",
+  "description": "JARVIS - Personal AI Assistant with Todoist, Telegram, and automation capabilities",
+  "dependencies": {
+    "better-sqlite3": "^12.5.0",
+    "dotenv": "^17.2.3",
+    "node-cron": "^4.2.1",
+    "node-telegram-bot-api": "^0.66.0",
+    "readline": "^1.3.0"
+  }
+}
