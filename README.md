@@ -292,3 +292,6 @@ MIT License - see LICENSE file for details.
 ## Author
 
 Built with care for personal productivity.
+
+---
+*Last verified: December 2025*
